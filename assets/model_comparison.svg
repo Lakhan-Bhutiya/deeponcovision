@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <text x="320" y="34" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">Validation accuracy by model (reported)</text>
+
+  <!-- axes: y from 0 to 100, plot area y=60..300 (240px), x=80..600 -->
+  <g stroke="#e5e5e5" stroke-width="1">
+    <line x1="80" y1="300" x2="600" y2="300"/>
+    <line x1="80" y1="252" x2="600" y2="252"/>
+    <line x1="80" y1="204" x2="600" y2="204"/>
+    <line x1="80" y1="156" x2="600" y2="156"/>
+    <line x1="80" y1="108" x2="600" y2="108"/>
+    <line x1="80" y1="60"  x2="600" y2="60"/>
+  </g>
+  <g font-size="12" fill="#666" text-anchor="end">
+    <text x="72" y="304">0%</text>
+    <text x="72" y="256">20%</text>
+    <text x="72" y="208">40%</text>
+    <text x="72" y="160">60%</text>
+    <text x="72" y="112">80%</text>
+    <text x="72" y="64">100%</text>
+  </g>
+  <line x1="80" y1="60" x2="80" y2="300" stroke="#999"/>
+  <line x1="80" y1="300" x2="600" y2="300" stroke="#999"/>
+
+  <!-- bars: height = acc * 2.4 -->
+  <rect x="125" y="93.6"  width="90" height="206.4" rx="4" fill="#4A90D9"/>
+  <rect x="295" y="76.8"  width="90" height="223.2" rx="4" fill="#E67E22"/>
+  <rect x="465" y="84"    width="90" height="216"   rx="4" fill="#27AE60"/>
+
+  <g font-size="16" font-weight="bold" fill="#222" text-anchor="middle">
+    <text x="170" y="86">86%</text>
+    <text x="340" y="69">93%</text>
+    <text x="510" y="76">90%</text>
+  </g>
+  <g font-size="14" fill="#222" text-anchor="middle">
+    <text x="170" y="322">CNN</text>
+    <text x="340" y="322">BERT</text>
+    <text x="510" y="322">Fusion</text>
+  </g>
+  <g font-size="12" fill="#666" text-anchor="middle">
+    <text x="170" y="339">image only</text>
+    <text x="340" y="339">text only</text>
+    <text x="510" y="339">image + text</text>
+  </g>
+  <text x="320" y="368" text-anchor="middle" font-size="11" fill="#888">Numbers as reported by the training runs. See "The fine print" in the README before quoting them.</text>
+</svg>

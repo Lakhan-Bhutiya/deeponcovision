@@ -1,0 +1,23 @@
+# Model weights (1.7 GB total; two files exceed GitHub's 100 MB limit)
+Models/
+*.pth
+*.pt
+
+# Data (Kaggle + MIMIC-III; MIMIC is under a data use agreement)
+cancer_data/
+big_data/
+train_split/
+mimic_demo/
+test/
+*.csv
+*.tif
+*.zip
+
+# Notebook / Python noise
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+kaggle.json
