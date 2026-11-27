@@ -177,14 +177,14 @@ This is the section that matters. Every project has one. Most hide it. In rough 
 
 Every bug here was real. Every fix was earned.
 
-| Symptom | What was actually going on | Fix | Time lost |
-|---|---|---|---|
-| `FileNotFoundError: cancer-detection/train7882da...tif` | `IMG_DIR + id` with no `/` in between | Added one `/` | 3 days |
-| BERT hits 100% validation accuracy | Synthetic notes had a different template per class, so BERT learned the template | Switched to real MIMIC-III notes | 1 day of pride, then 1 day of fixing |
-| Combiner predicts NORMAL for everything | 234 parameters found the laziest local minimum available | Replaced it with a weighted average | Afternoon |
-| GPU at 9% utilisation | Data loading on the CPU was the bottleneck | batch 256, `num_workers=4`, `pin_memory=True`, then feature caching | Several coffees |
-| MIMIC demo notes table is empty | It just is. 0 rows. | Cried, then used the full MIMIC-III | 6 min 41 s download + denial |
-| `UNEXPECTED` keys wall when loading BERT | The MLM pretraining head that nobody asked for | Ignore it, like a smoke alarm with a low battery | 10 minutes of panic |
+| Symptom | What was actually going on | Fix | 
+|---|---|---|
+| `FileNotFoundError: cancer-detection/train7882da...tif` | `IMG_DIR + id` with no `/` in between | Added one `/` | 
+| BERT hits 100% validation accuracy | Synthetic notes had a different template per class, so BERT learned the template | Switched to real MIMIC-III notes | 
+| Combiner predicts NORMAL for everything | 234 parameters found the laziest local minimum available | Replaced it with a weighted average | 
+| GPU at 9% utilisation | Data loading on the CPU was the bottleneck | batch 256, `num_workers=4`, `pin_memory=True`, then feature caching | 
+| MIMIC demo notes table is empty | It just is. 0 rows. | Cried, then used the full MIMIC-III | 
+| `UNEXPECTED` keys wall when loading BERT | The MLM pretraining head that nobody asked for | Ignore it, like a smoke alarm with a low battery | 
 
 ---
 
